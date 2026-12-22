@@ -54,12 +54,12 @@ Data           PostgreSQL/PostGIS · Pandas · Airflow
 | [pixel-art-studio](https://github.com/YanCheng-go/pixel-art-studio) | Browser-based pixel art editor with AI generation (Gemini) a... | 5 |
 | [danskprep](https://github.com/YanCheng-go/danskprep) | An app for Danish exam preparation. | 3 |
 | [litmus-test-yan](https://github.com/YanCheng-go/litmus-test-yan) | A simple deforestation detector using Landsat timeseries | 1 |
-| [Cross-Resolution-Dead-Tree-Segmentation](https://github.com/YanCheng-go/Cross-Resolution-Dead-Tree-Segmentation) | Cross-resolution segmentation of individual dead trees from ... | 1 |
-| [YanCheng-go](https://github.com/YanCheng-go/YanCheng-go) | GitHub profile README — auto-synced from yancheng-go.github.... | - |
+| [learn-cybersecurity](https://github.com/YanCheng-go/learn-cybersecurity) | Self-study cybersecurity plan: free courses, videos, labs an... | - |
+| [learn-danish-pd3](https://github.com/YanCheng-go/learn-danish-pd3) | Six-month study plan for the Danish exam Prøve i Dansk 3 (PD... | - |
 <!-- PINNED-REPOS:END -->
 
 ---
 
 <div align="center">
-<sub>Auto-updated via GitHub Actions · <!-- LAST-UPDATED:START -->2026-12-21<!-- LAST-UPDATED:END --></sub>
+<sub>Auto-updated via GitHub Actions · <!-- LAST-UPDATED:START -->2026-12-22<!-- LAST-UPDATED:END --></sub>
 </div>
